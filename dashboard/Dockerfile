@@ -20,6 +20,7 @@ FROM busybox:1.36
 COPY --from=build /app/dist /site
 # /srv is the shared volume. On every start, replace its contents with this
 # image's build, so `docker compose up -d --build` publishes a new dashboard.
-RUN mkdir -p /srv && chown 65534:65534 /srv
-USER 65534:65534
-CMD ["sh", "-c", "rm -rf /srv/* && cp -r /site/. /srv/ && exec sleep infinity"]
+# It runs as root because Docker may create the volume owned by root. The
+# compose file drops every Linux capability except the two file-permission ones
+# the copy needs; the container has no ports and Caddy mounts the files read-only.
+CMD ["sh", "-c", "rm -rf /srv/* && cp -r /site/. /srv/ && chmod -R a+rX /srv && exec sleep infinity"]
