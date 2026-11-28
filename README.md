@@ -28,9 +28,11 @@ Any server on the internet is attacked by bots within minutes. Small organisatio
 | ![Login](docs/screenshots/login.png) | ![Lab Monitor](docs/screenshots/lab-monitor.png) |
 | **Login** — the lab is locked behind an API token | **Lab Monitor** — lab voltage (threat level), stats, ATT&CK techniques, top passwords |
 | ![Lab Tapes](docs/screenshots/lab-tapes.png) | ![Tape replay](docs/screenshots/tape-replay.png) |
-| **Lab Tapes** — every recorded session with its severity class and techniques | **Tape replay** — the attacker's keystrokes as a terminal, the lab note and defanged IOCs |
+| **Lab Tapes** — filter thousands of tapes by severity, date, technique or attacker; the replay stays in view | **Tape replay** — the attacker's keystrokes as a terminal, the lab note and defanged IOCs |
 | ![Containment](docs/screenshots/containment.png) | ![Phone view](docs/screenshots/phone.png) |
-| **Containment** — hardening checklist and generated rules, downloadable as a script | **Phone** — the whole dashboard works on mobile |
+| **Containment** — hardening checklist and generated rules, each linked to the tape that proves it | **Phone** — the whole dashboard works on mobile |
+| ![Triage](docs/screenshots/lab-tapes-filters.png) | |
+| **Triage** — review marks, "Reviewed, next", J/K/R keys, and ×N badges for attackers who keep coming back | |
 
 ## Quick start
 _Coming soon:_ `docker compose up -d`
