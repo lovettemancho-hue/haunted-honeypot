@@ -242,6 +242,15 @@ class TestCat:
         assert result.output.splitlines()[-1] == "cat: /nope: No such file or directory"
 
 
+    async def test_common_recon_files_exist(self, ctx: SessionContext) -> None:
+        # Attackers read these first; a missing /etc/passwd gives the trap away.
+        passwd = await cat(["/etc/passwd"], ctx)
+        assert not passwd.is_error
+        assert passwd.output.startswith("root:x:0:0:")
+        release = await cat(["/etc/redhat-release"], ctx)
+        assert release.output == "CentOS release 5.2 (Final)"
+
+
 class TestTouch:
     async def test_creates_file(self, ctx: SessionContext) -> None:
         result = await touch(["/tmp/a.txt"], ctx)

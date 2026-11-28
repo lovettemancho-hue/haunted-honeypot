@@ -18,6 +18,38 @@ root:
           owner: root
           mtime: "Jan 15  2009"
           content: "records-srv-09\n"
+        passwd:
+          type: file
+          permissions: "-rw-r--r--"
+          owner: root
+          mtime: "Oct 31  2013"
+          content: |
+            root:x:0:0:root:/root:/bin/bash
+            bin:x:1:1:bin:/bin:/sbin/nologin
+            daemon:x:2:2:daemon:/sbin:/sbin/nologin
+            adm:x:3:4:adm:/var/adm:/sbin/nologin
+            lp:x:4:7:lp:/var/spool/lpd:/sbin/nologin
+            mail:x:8:12:mail:/var/spool/mail:/sbin/nologin
+            ftp:x:14:50:FTP User:/var/ftp:/sbin/nologin
+            nobody:x:99:99:Nobody:/:/sbin/nologin
+            sshd:x:74:74:Privilege-separated SSH:/var/empty/sshd:/sbin/nologin
+            mysql:x:27:27:MySQL Server:/var/lib/mysql:/bin/bash
+            caretaker:x:500:500:H. Caretaker,Records Vault:/home/caretaker:/bin/bash
+        redhat-release:
+          type: file
+          permissions: "-rw-r--r--"
+          owner: root
+          mtime: "Jan 15  2009"
+          content: "CentOS release 5.2 (Final)\n"
+        issue:
+          type: file
+          permissions: "-rw-r--r--"
+          owner: root
+          mtime: "Jan 15  2009"
+          content: |
+            CentOS release 5.2 (Final)
+            Kernel \r on an \m
+
     root:
       type: dir
       permissions: "drwx------"
