@@ -43,5 +43,10 @@ Attacker input is treated as data, never code. The trap runs in a locked-down co
 ## How Kiro was used
 _Write-up in progress:_ steering docs, specs, hooks, MCP, property-based testing and custom agents. See [`.kiro/`](.kiro/).
 
+## Team
+
+- **Mancho Lovette Feseng** ([@lovettemancho-hue](https://github.com/lovettemancho-hue)): project lead. Idea, design, Kiro specs and steering, the trap, Brain and dashboard, and the Google Cloud deployment.
+- **Favour N. Emmanuel** ([@F-Emm](https://github.com/F-Emm)): submission review, testing of the live honeypot, and final fixes.
+
 ## License
 [MIT](LICENSE)
